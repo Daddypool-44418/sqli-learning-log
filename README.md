@@ -2,7 +2,7 @@
 
 A public log of my journey through PortSwigger's [SQL Injection](https://portswigger.net/web-security/sql-injection) module on Web Security Academy — written to document what I'm learning and to help other beginners in offensive security follow the same path.
 
-Junior web pentester, still early in the journey — learning something new every day and writing about it as I go. This is my third public learning series, after [API Security](https://github.com/YOUR_USERNAME/api-security-learning-log) and [XSS](https://github.com/YOUR_USERNAME/xss-learning-log).
+Junior web pentester, still early in the journey — learning something new every day and writing about it as I go. This is my third public learning series, after [API Security](https://github.com/Daddypool-44418/api-security-learning-log) and [XSS](https://github.com/Daddypool-44418/xss-learning-log).
 
 **No lab spoilers.** You won't find copy-paste payloads or step-by-step solutions to PortSwigger's labs here — solving them yourself is where the actual learning happens. What you will find is how I think through each concept, what I tried, what failed, and how it maps to real-world testing.
 
@@ -12,7 +12,7 @@ Posts follow the PortSwigger SQL Injection module in order, so you can read alon
 
 | # | Topic | Covers | Status |
 |---|-------|--------|--------|
-| 01 | Starting SQL Injection: What It Actually Is | What SQLi is, impact of a successful attack, how detection works, where it shows up in different parts of a query | 🔜 Coming up |
+| 01 | [Starting SQL Injection: What It Actually Is](posts/01-starting-sql-injection.md) | What SQLi is, impact of a successful attack, how detection works, where it shows up in different parts of a query | ✅ Published |
 | 02 | Core SQLi Examples | Retrieving hidden data, subverting application logic, second-order (stored) SQL injection | 🔜 Coming up |
 | 03 | UNION Attacks | Determining column count, finding useful data types, retrieving data from other tables, combining multiple values in one column | 🔜 Coming up |
 | 04 | Examining the Database | Querying database type/version, listing tables and columns, platform differences | 🔜 Coming up |
