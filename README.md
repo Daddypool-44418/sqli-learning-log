@@ -13,7 +13,7 @@ Posts follow the PortSwigger SQL Injection module in order, so you can read alon
 | # | Topic | Covers | Status |
 |---|-------|--------|--------|
 | 01 | [Starting SQL Injection: What It Actually Is](posts/01-starting-sql-injection.md) | What SQLi is, impact of a successful attack, how detection works, where it shows up in different parts of a query | ✅ Published |
-| 02 | Core SQLi Examples | Retrieving hidden data, subverting application logic, second-order (stored) SQL injection | 🔜 Coming up |
+| 02 | [Core SQLi Examples](posts/02-core-sqli-examples.md) | Retrieving hidden data, subverting application logic, second-order (stored) SQL injection | ✅ Published |
 | 03 | UNION Attacks | Determining column count, finding useful data types, retrieving data from other tables, combining multiple values in one column | 🔜 Coming up |
 | 04 | Examining the Database | Querying database type/version, listing tables and columns, platform differences | 🔜 Coming up |
 | 05 | Blind SQL Injection | Conditional responses, error-based techniques, time delays, out-of-band (OAST) techniques | 🔜 Coming up |
